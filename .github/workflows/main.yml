@@ -6,7 +6,7 @@ on:
 jobs:
   secure-rdp:
     runs-on: windows-latest
-    timeout-minutes: 360  # <--- FIX: Max timeout for GitHub-hosted runners is 360 mins (6 hours)
+    timeout-minutes: 3600  # <--- FIX: Max timeout for GitHub-hosted runners is 360 mins (6 hours)
 
     steps:
       - name: Configure Core RDP Settings
